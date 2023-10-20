@@ -1,4 +1,4 @@
-## Adding a new package
+## Adding a new local package
 
 1. Add the package under `./packages/`, or under `./` if it's a main package (e.g.: an application).
 2. Modify `./.github/workflows/ci.yml` so the new package will be tested with the CI workflow.
